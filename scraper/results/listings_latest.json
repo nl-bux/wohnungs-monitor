@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-18T11:46:31.008Z",
-  "durationMs": 135899,
+  "timestamp": "2026-12-19T11:13:10.335Z",
+  "durationMs": 97480,
   "totalFound": 2,
   "criteria": {
     "minRooms": 3,
@@ -8,12 +8,7 @@
     "minSize": 80,
     "maxPrice": 2400
   },
-  "errors": [
-    {
-      "scraper": "WohnbauMainz",
-      "error": "page.goto: Timeout 35000ms exceeded.\nCall log:\n  - navigating to \"https://www.wohnbau-mainz.de/wohnungsangebote\", waiting until \"networkidle\"\n"
-    }
-  ],
+  "errors": [],
   "listings": [
     {
       "titel": "Ruhiges Zuhause mit offenem Wohngefühl",
